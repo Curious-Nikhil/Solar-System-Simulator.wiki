@@ -1,7 +1,7 @@
 ### Contact
 
 * [Website](http://bit.ly/spacetime_web)
-* [Youtube Channel}(https://www.youtube.com/channel/UChLW7KG9lP4oAjEjP0F99mg)
+* [Youtube Channel](https://www.youtube.com/channel/UChLW7KG9lP4oAjEjP0F99mg)
 * [Science](https://spacetimeweb.wixsite.com/home/science)
 * [Telescope](https://spacetimeweb.wixsite.com/home/telescope)
 * [Flickr Pics](https://www.flickr.com/photos/spacetimeweb)
